@@ -39,7 +39,7 @@ No DRM (Widevine, FairPlay, PlayReady), paywall, login or expired-token bypass. 
 ## Use
 Open a page with a video and play it for a few seconds. A small download icon appears in the corner of the video (grey = cannot download yet; tap to see why). Tap it. The first time, you choose a language and accept the [terms of use](ui/terms.html). Click the extension icon to list every source on the tab, pick a quality, and see your tasks.
 
-![First-run dialog](assets/screenshots/2-first-run-dialog.png) ![Progress](assets/screenshots/3-progress.png) ![Telegram panel on a mock page](assets/screenshots/5-telegram.png)
+![First-run dialog](assets/screenshots/2-first-run-dialog.png) ![Progress](assets/screenshots/3-progress.png) ![Telegram Web panel](assets/screenshots/4-telegram.png)
 
 Screenshots were taken in Chromium against a local test page.
 
