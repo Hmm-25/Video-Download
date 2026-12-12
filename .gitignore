@@ -1,0 +1,15 @@
+# kết quả build và tệp tạm
+dist/
+*.zip
+*.xpi
+*.bak
+node_modules/
+.DS_Store
+Thumbs.db
+# hồ sơ trình duyệt/ảnh chụp tạm do bộ kiểm thử e2e tạo ra
+vdt-*/
+vdf-*/
+# khóa/khai báo cá nhân (không bao giờ đưa lên repo)
+.env
+*.pem
+web-ext-artifacts/

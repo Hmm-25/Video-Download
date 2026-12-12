@@ -1,0 +1,27 @@
+name: CI
+on:
+  push:
+  pull_request:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Kiểm tra cú pháp JavaScript
+        run: |
+          for f in $(find background content ui -name '*.js' ! -path 'background/*'); do node --check "$f"; done
+          for f in background/*.js; do node --input-type=module --check < "$f"; done
+      - name: Kiểm tra manifest
+        run: |
+          python3 -c "import json;json.load(open('manifest.json'));json.load(open('manifest.firefox.json'))"
+      - name: Kiểm thử đơn vị
+        run: node test/unit.mjs
+      - name: Đóng gói thử
+        run: bash scripts/build.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video-download-build
+          path: dist/

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Video Download</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<header>
+  <img src="../assets/icon32.png" alt="" width="28" height="28">
+  <div class="ht">
+    <div class="name">Video Download</div>
+    <div class="scan"><span class="dot"></span><span id="scan">Đang quét trang…</span></div>
+  </div>
+</header>
+<nav role="tablist">
+  <button role="tab" id="tab-v" aria-selected="true">Video <b id="cv">0</b></button>
+  <button role="tab" id="tab-d" aria-selected="false"><span data-en="Downloads">Tải xuống</span> <b id="cd">0</b></button>
+</nav>
+<div id="msg" role="status" hidden></div>
+<main id="list" aria-live="polite"></main>
+<footer>
+  <label class="sw"><input type="checkbox" id="floating"><span class="knob"></span><span>Nút "Tải" trên video</span></label>
+  <label class="sw"><input type="checkbox" id="accel"><span class="knob"></span><span>Tăng tốc (nhiều kết nối song song)</span></label>
+  <label class="sw"><input type="checkbox" id="scheduler"><span class="knob"></span><span>Xếp hàng &amp; chia kết nối giữa các tác vụ</span></label>
+  <label class="sw"><input type="checkbox" id="rangeStrict"><span class="knob"></span><span>Kiểm tra nghiêm phản hồi Range (chặn dữ liệu sai vị trí)</span></label>
+  <label class="sw"><input type="checkbox" id="integrity"><span class="knob"></span><span>Kiểm tra toàn vẹn tệp sau khi tải (chỉ gắn nhãn)</span></label>
+  <div class="opts">
+    <label>Định dạng
+      <select id="format"><option value="auto">Tự động (MP4 nếu ghép an toàn)</option><option value="mp4">MP4</option><option value="mkv">MKV</option><option value="original">Giữ nguyên gốc</option></select></label>
+    <label>Số kết nối
+      <select id="conns"><option>2</option><option>4</option><option>6</option><option>8</option><option>12</option><option>16</option></select></label>
+  </div>
+  <div class="fl">
+    <button id="clear" class="link">Xóa lịch sử</button>
+    <a href="https://discord.gg/Q4b7mEyHD8" target="_blank" rel="noopener noreferrer" class="link">Tham gia Discord</a>
+  </div>
+  <div class="langrow"><span>Ngôn ngữ</span><div class="lc" role="group" aria-label="Language"><button type="button" data-l="vi" aria-pressed="true">🇻🇳 VI</button><button type="button" data-l="en" aria-pressed="false">🇬🇧 EN</button></div></div>
+  <div class="tl"><a href="terms.html" target="_blank">Điều khoản sử dụng</a><a href="about.html" target="_blank">Quyền riêng tư &amp; giới hạn · Miễn trừ trách nhiệm</a></div>
+  <div class="credit">© 2026 Video Download <span id="ver"></span> • <b>latervipro</b>. Bạn tự chịu trách nhiệm khi sử dụng.</div>
+</footer>
+<script src="../content/i18n.js"></script>
+<script src="../content/consent.js"></script>
+<script src="popup.js"></script>
+</body>
+</html>

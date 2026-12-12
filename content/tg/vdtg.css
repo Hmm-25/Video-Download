@@ -1,0 +1,40 @@
+/* Video Download cho Telegram Web: bảng nổi kéo thả được, nút Tải trên tin nhắn */
+#vdtg-root{position:fixed;z-index:2147483000;left:8px;top:96px;width:min(92vw,340px);max-height:78vh;display:flex;flex-direction:column;background:#17212b;color:#e8eef4;border:1px solid #2b3a4a;border-radius:14px;box-shadow:0 6px 24px rgba(0,0,0,.5);font:13px/1.35 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow:hidden}
+#vdtg-root.vdtg-min{width:auto;max-width:92vw;border-radius:22px}
+#vdtg-root *{box-sizing:border-box}
+.vdtg-head{display:flex;align-items:center;gap:8px;padding:9px 12px;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;background:#1f2c3a}
+.vdtg-head.vdtg-drag{cursor:grabbing}
+.vdtg-grip{opacity:.6;letter-spacing:-2px;font-size:14px}
+.vdtg-title{font-weight:600;flex:1;white-space:nowrap}
+.vdtg-badge{background:#3390ec;color:#fff;border-radius:10px;padding:0 7px;font-size:11px;min-width:18px;text-align:center}
+.vdtg-tog{width:26px;height:26px;border-radius:13px;background:#2b3a4a;display:flex;align-items:center;justify-content:center;font-size:16px;line-height:1}
+.vdtg-body{display:flex;flex-direction:column;gap:8px;padding:10px 12px 12px;overflow:auto;min-height:0}
+#vdtg-root.vdtg-min .vdtg-body{display:none}
+.vdtg-status{color:#9fb2c4;font-size:12px;min-height:16px;word-break:break-word}
+.vdtg-row{display:flex;gap:6px;flex-wrap:wrap}
+.vdtg-btn{flex:1 1 auto;border:0;border-radius:9px;padding:9px 10px;background:#3390ec;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+.vdtg-btn.vdtg-sec{background:#2b3a4a}
+.vdtg-btn.vdtg-danger{background:#c0392b}
+.vdtg-btn:disabled{opacity:.45}
+.vdtg-opts{display:flex;flex-direction:column;gap:4px;font-size:12px;color:#c5d1dc}
+.vdtg-opts label{display:flex;align-items:center;gap:8px}
+.vdtg-opts input{width:16px;height:16px}
+.vdtg-q{display:flex;flex-direction:column;gap:5px;max-height:34vh;overflow:auto}
+.vdtg-qi{background:#1f2c3a;border-radius:8px;padding:6px 8px;font-size:12px}
+.vdtg-qn{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vdtg-qs{color:#9fb2c4;font-size:11px;word-break:break-word}
+.vdtg-qs.vdtg-err{color:#ff8a80}.vdtg-qs.vdtg-ok{color:#7ddc8a}
+.vdtg-bar{height:3px;border-radius:2px;background:#2b3a4a;margin-top:4px;overflow:hidden}
+.vdtg-bar>i{display:block;height:100%;background:#3390ec;width:0}
+.vdtg-sum{color:#9fb2c4;font-size:12px}
+.vdtg-ib{position:absolute;top:6px;right:6px;z-index:5;border:0;border-radius:12px;padding:3px 10px;background:rgba(0,0,0,.62);color:#fff;font:600 12px/1.4 system-ui,sans-serif;cursor:pointer}
+.vdtg-ib[data-s=dl]{background:#3390ec}.vdtg-ib[data-s=done]{background:#2e7d32}.vdtg-ib[data-s=err]{background:#c0392b}
+/* Tải ngầm: ẩn trình xem media trong lúc lấy nguồn */
+html.vdtg-silent .media-viewer-whole,html.vdtg-silent .media-viewer-mover,html.vdtg-silent .media-viewer-overlays,html.vdtg-silent .ghost,html.vdtg-silent #MediaViewer,html.vdtg-silent .MediaViewer{opacity:0!important;transition:none!important;animation:none!important}
+
+.vdtg-opt{display:flex;align-items:center;gap:10px;padding:5px 0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.vdtg-sw{flex:none;width:34px;height:20px;border-radius:10px;background:#3a4b5c;position:relative;transition:background .15s}
+.vdtg-sw i{position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:8px;background:#fff;transition:transform .15s}
+.vdtg-sw.vdtg-on{background:#3390ec}.vdtg-sw.vdtg-on i{transform:translateX(14px)}
+
+.vdtg-cp{margin-top:4px;background:#2b3a4a;color:#cfe3f5;border:0;border-radius:6px;padding:4px 8px;font-size:11px;cursor:pointer}

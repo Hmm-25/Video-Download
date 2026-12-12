@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quyền riêng tư &amp; giới hạn — Video Download</title>
+<meta name="vd-title-vi" content="Quyền riêng tư &amp; giới hạn — Video Download">
+<meta name="vd-title-en" content="Privacy & limits — Video Download">
+<link rel="stylesheet" href="page.css">
+</head>
+<body>
+<div class="wrap">
+<header class="top"><b>Video Download</b>
+  <div><span class="langlab"><span data-lang="vi">Ngôn ngữ</span><span data-lang="en" hidden>Language</span></span><span class="lc" role="group" aria-label="Language"><button type="button" data-l="vi" aria-pressed="true">🇻🇳 VI</button><button type="button" data-l="en" aria-pressed="false">🇬🇧 EN</button></span></div>
+</header>
+<main>
+<section data-lang="vi" lang="vi">
+    <h1>Quyền riêng tư &amp; giới hạn · Miễn trừ trách nhiệm</h1>
+    <p class="by">Video Download <span class="ver"></span> · Created by latervipro</p>
+    <p>Công cụ phát hiện và tải video từ các nguồn web được hỗ trợ. Chỉ tải nội dung bạn có quyền truy cập và được phép tải.</p>
+    <h3>1. Quyền riêng tư</h3>
+    <ul>
+      <li>Tiện ích xử lý dữ liệu trên thiết bị, không có máy chủ riêng, tài khoản, quảng cáo hoặc hệ thống thống kê tập trung.</li>
+      <li>Khi phát hiện và tải video, tiện ích có thể gửi yêu cầu đến nguồn video để nhận diện và lấy nội dung.</li>
+      <li>Tiện ích có thể đọc phản hồi video và một phần dữ liệu JSON từ trang đang mở.</li>
+      <li>Lịch sử lưu tên tệp, định dạng, dung lượng, tên miền, trạng thái và thông tin tác vụ; không lưu URL nguồn đầy đủ.</li>
+      <li>Thông tin nguồn và dữ liệu tạm của tác vụ có thể được lưu cục bộ để hỗ trợ tải, tiếp tục tải và xử lý lỗi.</li>
+      <li>Tệp tạm được lưu trong vùng lưu trữ riêng của tiện ích và được dọn dẹp theo quá trình quản lý tác vụ.</li>
+    </ul>
+    <p class="sub2">Báo cáo lỗi</p>
+    <p>Nút Sao chép lỗi chỉ tạo văn bản trên thiết bị, không tự động gửi cho tác giả.</p>
+    <p>Báo cáo có thể chứa phiên bản tiện ích, thông tin trình duyệt, đường dẫn trang và nguồn đã lược bỏ phần truy vấn, trạng thái tải, cài đặt và nhật ký lỗi.</p>
+    <p>Chỉ khi bạn chủ động gửi báo cáo, người nhận mới có thể xem nội dung. Hãy kiểm tra thông tin trước khi chia sẻ.</p>
+    <h3>2. Quyền truy cập và lý do</h3>
+    <ul>
+      <li>webRequest: Nhận diện phản hồi video và playlist.</li>
+      <li>HTTP/HTTPS Host Access: Đọc phản hồi trên các trang web và thực hiện yêu cầu tải cần thiết.</li>
+      <li>downloads: Yêu cầu trình duyệt lưu tệp và theo dõi tiến trình.</li>
+      <li>declarativeNetRequestWithHostAccess: Điều chỉnh Referer/Origin phục vụ tải video và chặn chuyển hướng đến địa chỉ nội bộ.</li>
+      <li>storage: Lưu cài đặt, lịch sử và trạng thái tác vụ.</li>
+    </ul>
+    <h3>3. Giới hạn kỹ thuật</h3>
+    <ul>
+      <li>Không hỗ trợ hoặc vượt DRM (Widevine, FairPlay, PlayReady), paywall, đăng nhập hay token hết hạn.</li>
+      <li>Không tải livestream, blob/MSE thuần, localhost, mạng nội bộ hoặc địa chỉ metadata.</li>
+      <li>Hỗ trợ MP4, WebM, MKV trực tiếp; HLS VOD và DASH không DRM.</li>
+      <li>Hỗ trợ Telegram Web trên các tên miền web.telegram.org, webk.telegram.org và webz.telegram.org.</li>
+      <li>Không hỗ trợ chuyển mã video.</li>
+      <li>Trang web thay đổi có thể khiến tính năng ngừng hoạt động.</li>
+      <li>Video có thể tải thiếu, lỗi hoặc không phát được.</li>
+      <li>Cần dung lượng trống khoảng gấp đôi kích thước video khi lưu.</li>
+    </ul>
+    <h3 id="mien-tru">4. Miễn trừ trách nhiệm</h3>
+    <p>Video Download được cung cấp theo hiện trạng (AS IS), không bảo đảm hoạt động liên tục, chính xác hoặc tương thích với mọi trang web.</p>
+    <p>Bạn tự chịu trách nhiệm về nội dung tải xuống, quyền sử dụng, lưu trữ và chia sẻ nội dung đó.</p>
+    <p>Trong phạm vi pháp luật cho phép, tác giả (latervipro) không chịu trách nhiệm đối với thiệt hại phát sinh từ việc sử dụng hoặc không thể sử dụng tiện ích, lỗi tải xuống, mất dữ liệu hoặc vi phạm quyền của bên thứ ba do người dùng gây ra.</p>
+    <p>Điều khoản này không loại trừ những trách nhiệm mà pháp luật không cho phép loại trừ.</p>
+</section>
+<section data-lang="en" lang="en" hidden>
+    <h1>Privacy &amp; limits · Disclaimer</h1>
+    <p class="by">Video Download <span class="ver"></span> · Created by latervipro</p>
+    <p>A tool that detects and downloads videos from supported web sources. Only download content you can access and are allowed to download.</p>
+    <h3>1. Privacy</h3>
+    <ul>
+      <li>The extension processes data on your device. It has no server of its own, no accounts, no ads and no central analytics.</li>
+      <li>When detecting and downloading a video, it may send requests to the video's source to identify and fetch the content.</li>
+      <li>It may read video responses and part of the JSON data from the page you have open.</li>
+      <li>History stores the file name, format, size, domain, status and task details; it does not store the full source URL.</li>
+      <li>Source details and temporary task data may be stored locally to support downloading, resuming and error handling.</li>
+      <li>Temporary files live in the extension's own storage area and are cleaned up as tasks are managed.</li>
+    </ul>
+    <p class="sub2">Error reports</p>
+    <p>The Copy error button only builds text on your device and does not send anything to the author automatically.</p>
+    <p>A report may contain the extension version, browser information, the page address and source with the query part removed, download status, settings and the error log.</p>
+    <p>Recipients can only see the content if you choose to send the report. Please review it before sharing.</p>
+    <h3>2. Permissions and why</h3>
+    <ul>
+      <li>webRequest: Identify video and playlist responses.</li>
+      <li>HTTP/HTTPS host access: Read responses on web pages and make the download requests that are needed.</li>
+      <li>downloads: Ask the browser to save files and track progress.</li>
+      <li>declarativeNetRequestWithHostAccess: Adjust Referer/Origin for video downloads and block redirects to internal addresses.</li>
+      <li>storage: Save settings, history and task state.</li>
+    </ul>
+    <h3>3. Technical limits</h3>
+    <ul>
+      <li>No support for, and no bypassing of, DRM (Widevine, FairPlay, PlayReady), paywalls, sign-in or expired tokens.</li>
+      <li>No live streams, plain blob/MSE, localhost, internal networks or metadata addresses.</li>
+      <li>Supports direct MP4, WebM, MKV; HLS VOD and DRM-free DASH.</li>
+      <li>Supports Telegram Web on web.telegram.org, webk.telegram.org and webz.telegram.org.</li>
+      <li>No video transcoding.</li>
+      <li>A website change can make a feature stop working.</li>
+      <li>A video may download incomplete, faulty or unplayable.</li>
+      <li>You need free space of about twice the video size while saving.</li>
+    </ul>
+    <h3 id="mien-tru-en">4. Disclaimer</h3>
+    <p>Video Download is provided “AS IS”, with no guarantee of uninterrupted operation, accuracy or compatibility with every website.</p>
+    <p>You are responsible for the content you download and for your right to use, store and share it.</p>
+    <p>To the extent permitted by law, the author (latervipro) is not liable for damages arising from using or being unable to use the extension, download errors, data loss, or infringement of third-party rights caused by the user.</p>
+    <p>These terms do not exclude liability that the law does not allow to be excluded.</p>
+</section>
+</main>
+<div class="links">
+  <a href="terms.html"><span data-lang="vi">Điều khoản sử dụng</span><span data-lang="en" hidden>Terms of use</span></a>
+  <a href="https://discord.gg/Q4b7mEyHD8" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Tham gia cộng đồng Discord</span><span data-lang="en" hidden>Join the Discord community</span></a>
+</div>
+<div class="credit">© 2026 Video Download <span class="ver"></span> • <b>latervipro</b>. <span data-lang="vi">Bạn tự chịu trách nhiệm khi sử dụng.</span><span data-lang="en" hidden>You are responsible for how you use it.</span></div>
+</div>
+<script src="../content/i18n.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

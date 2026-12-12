@@ -1,0 +1,17 @@
+name: Đề xuất tính năng / Feature request
+description: Ý tưởng cải thiện tiện ích
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Bạn muốn làm được điều gì, và hiện đang vướng ở đâu?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Bạn hình dung nó hoạt động thế nào?
+  - type: markdown
+    attributes:
+      value: Lưu ý dự án không hỗ trợ vượt DRM, paywall, đăng nhập hay chuyển mã video.

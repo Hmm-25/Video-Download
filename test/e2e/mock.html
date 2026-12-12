@@ -1,0 +1,16 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<style>body{margin:0;background:#0e1621;color:#fff;font:14px sans-serif}.bubbles{position:fixed;inset:0}.scrollable-y{height:100vh;overflow:auto}.bubble{margin:10px;padding:6px;background:#182533;width:340px}.media-inner{position:relative;width:320px;height:180px;overflow:hidden}.media-inner img{width:100%;height:100%;object-fit:cover}.video-time{position:absolute;left:4px;top:4px;background:#0008;padding:1px 5px}.media-viewer-whole{position:fixed;inset:0;background:#000;z-index:100}.media-viewer-whole video,.media-viewer-whole img{position:absolute;left:5vw;top:10vh;width:90vw;max-height:80vh}</style>
+<div class="chat active"><div class="chat-info"><span class="peer-title">Nhóm Test</span></div></div>
+<div class="bubbles"><div class="scrollable scrollable-y" id="sc"></div></div>
+<script>
+const msgs=[[101,'v',1,'0:10'],[102,'v',2,'0:14'],[103,'p',1,''],[104,'v',3,'0:18'],[105,'v',1,'0:30'],[106,'v',1,'0:10']];
+const sc=document.getElementById('sc');
+for(const [mid,t,n,lab] of msgs){const b=document.createElement('div');b.className='bubble';b.dataset.mid=mid;b.dataset.kind=t;b.dataset.n=n;
+ b.innerHTML='<div class="bubble-content"><div class="media-inner"><img src="/p1.jpg">'+(lab?'<span class="video-time">'+lab+'</span>':'')+'</div></div>';sc.appendChild(b);}
+document.addEventListener('touchend',async ev=>{const mi=ev.target.closest&&ev.target.closest('.media-inner');if(!mi)return;const b=mi.closest('.bubble');
+ const v=document.createElement('div');v.className='media-viewer-whole';
+ if(b.dataset.kind==='v'){v.innerHTML='<video muted autoplay src="/k/stream/'+b.dataset.n+'"></video>';}
+ else{const bl=await (await fetch('/p1.jpg')).blob();v.innerHTML='<img src="'+URL.createObjectURL(bl)+'">';}
+ setTimeout(()=>document.body.appendChild(v),120);},true);
+addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.media-viewer-whole').forEach(n=>n.remove());});
+</script>

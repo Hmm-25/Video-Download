@@ -1,0 +1,45 @@
+name: Báo lỗi / Bug report
+description: Tiện ích không tải được video hoặc chạy sai
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Cảm ơn bạn đã báo lỗi. Cách nhanh nhất: bấm **Sao chép lỗi** trong popup, bảng tiến trình hoặc bảng Telegram rồi dán vào ô cuối. Báo cáo tạo ngay trên máy bạn; hãy đọc lại trước khi dán (nó có thể chứa địa chỉ trang, đã bỏ phần sau dấu ?).
+  - type: input
+    id: version
+    attributes:
+      label: Phiên bản tiện ích
+      description: Hiện ở chân popup.
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Trình duyệt, phiên bản, hệ điều hành
+      placeholder: Firefox 130 trên Android 14
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Loại nguồn
+      options: [MP4/WebM/MKV trực tiếp, HLS (m3u8), DASH (mpd), Telegram Web, Không rõ]
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Các bước tải hiện lỗi
+      placeholder: "1. Mở trang...\n2. Bấm Tải...\n3. Thấy..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Kết quả mong đợi và kết quả thực tế
+  - type: textarea
+    id: report
+    attributes:
+      label: Báo cáo lỗi (dán nội dung nút "Sao chép lỗi")
+      render: text
