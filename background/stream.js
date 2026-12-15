@@ -139,7 +139,6 @@ function makeTally(h, plan) {
   return out;
 }
 
-const cum = (sizes, i) => { let o = 0; for (let k = 0; k < i; k++) o += sizes[k]; return o; };
 const extOf = { ts: 'ts', fmp4: 'mp4', packed: 'aac' };
 
 export async function runPlan(h, plan) {

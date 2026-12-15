@@ -7,11 +7,11 @@
     // ---- chung / popup ----
     // ---- hộp thoại xác nhận lần đầu ----
     'Chào mừng đến Video Download': 'Welcome to Video Download', 'Chọn ngôn ngữ và xác nhận để bắt đầu tải.': 'Pick a language and confirm to start downloading.',
-    'Tóm tắt:': 'Summary:', 'Miễn phí; được sao chép, sửa và đăng lại công khai nếu ghi rõ nguồn (tác giả latervipro và liên kết dự án gốc); chỉ tải nội dung bạn có quyền tải; không vượt DRM; xử lý trên máy bạn, không tài khoản, không quảng cáo.': 'Free; you may copy, modify and republish it publicly if you credit the source (author latervipro and a link to the original project); only download content you have the right to; no DRM bypass; runs on your device, no accounts, no ads.',
+    'Tóm tắt:': 'Summary:', 'Miễn phí; được sao chép, sửa và đăng lại công khai nếu ghi rõ nguồn (tên tác giả và liên kết dự án gốc); chỉ tải nội dung bạn có quyền tải; không vượt DRM; xử lý trên máy bạn, không tài khoản, không quảng cáo.': 'Free; you may copy, modify and republish it publicly if you credit the source (the name of the author and a link to the original project); only download content you have the right to; no DRM bypass; runs on your device, no accounts, no ads.',
     'Tôi đã đọc và đồng ý với ': 'I have read and agree to the ', 'điều khoản sử dụng': 'terms of use', '(không bắt buộc)': '(optional)', 'Cần tích đồng ý để tiếp tục.': 'Tick the box to continue.',
     'Xong, bắt đầu tải': 'Done, start downloading', 'Để sau': 'Not now',
     'Đang quét trang…': 'Scanning page…', 'Video': 'Video', 'Tải xuống': 'Download',
-    'Nút "Tải" trên video': '"Tải" button on videos', 'Tăng tốc (nhiều kết nối song song)': 'Speed up (parallel connections)',
+    'Nút tải trên video': 'Download button on videos', 'Tăng tốc (nhiều kết nối song song)': 'Speed up (parallel connections)',
     'Xếp hàng & chia kết nối giữa các tác vụ': 'Queue & share connections between tasks',
     'Kiểm tra nghiêm phản hồi Range (chặn dữ liệu sai vị trí)': 'Strict Range check (block misplaced data)',
     'Kiểm tra toàn vẹn tệp sau khi tải (chỉ gắn nhãn)': 'Check file integrity after download (label only)',

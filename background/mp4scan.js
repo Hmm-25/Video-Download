@@ -18,8 +18,6 @@ const T = (u, o) => String.fromCharCode(u[o], u[o + 1], u[o + 2], u[o + 3]);
 const u32 = (u, o) => ((u[o] << 24) | (u[o + 1] << 16) | (u[o + 2] << 8) | u[o + 3]) >>> 0;
 const u64 = (u, o) => u32(u, o) * 4294967296 + u32(u, o + 4);
 const u16 = (u, o) => (u[o] << 8) | u[o + 1];
-const i32 = (u, o) => u32(u, o) | 0;
-const i64 = (u, o) => ((u32(u, o) | 0) * 4294967296) + u32(u, o + 4);
 const hex = (u, o, n) => Array.from(u.subarray(o, o + n), (x) => x.toString(16).padStart(2, '0')).join('');
 
 export class Ctl {

@@ -2,7 +2,7 @@
 
 **Detect and download videos from the page you are viewing, with one tap. Built for Chromium-based browsers and Firefox (128+). Everything runs on your device.**
 
-By latervipro · Free · [Discord community](https://discord.gg/Q4b7mEyHD8) · [Tiếng Việt](README.vi.md)
+By latervipro · Free · [GitHub](https://github.com/Hmm-25/Video-Download) · [Discord community](https://discord.gg/Q4b7mEyHD8) · [Tiếng Việt](README.vi.md)
 
 ![Popup](assets/screenshots/1-popup.png)
 
@@ -28,9 +28,9 @@ No DRM (Widevine, FairPlay, PlayReady), paywall, login or expired-token bypass. 
 | Transcoding | No |
 
 ## Install
-**Firefox (desktop and Android):** Coming soon. The extension is pending Mozilla Add-ons review. The `.xpi` built by `scripts/build.sh` is unsigned and is only for submission or temporary loading in `about:debugging`. Firefox support is not yet verified on real devices.
+**Firefox (desktop and Android):** install from [Firefox Add-ons](https://addons.mozilla.org/addon/video-download-latervipro/). The `.xpi` built by `scripts/build.sh` is unsigned and is only for submission or temporary loading in `about:debugging`. Firefox support is not yet verified on real devices.
 
-**Chrome / Edge / Chromium:** download `video-download-<version>.zip` from [Releases](../../releases), unzip it to a folder you will keep, open `chrome://extensions`, turn on *Developer mode*, choose *Load unpacked* and select the folder that contains `manifest.json`.
+**Chrome / Edge / Chromium:** download `video-download-<version>.zip` from [Releases](https://github.com/Hmm-25/Video-Download/releases), unzip it to a folder you will keep, open `chrome://extensions`, turn on *Developer mode*, choose *Load unpacked* and select the folder that contains `manifest.json`.
 
 **Kiwi Browser (Android):** open `kiwi://extensions`, turn on *Developer mode*, choose *+ (from .zip/.crx/.user.js)* and select the zip.
 
@@ -60,7 +60,7 @@ Screenshots were taken in Chromium against a local test page.
 ## Testing status
 | Platform | Status |
 |---|---|
-| Chromium (headless, automated + simulated; 85 unit checks and four end-to-end suites pass) | Verified in simulation |
+| Chromium (headless, automated + simulated; 86 unit checks and four end-to-end suites pass) | Verified in simulation |
 | Chrome / Edge desktop, real device | Not yet verified |
 | Kiwi Browser, Chrome Android | Not yet verified |
 | Firefox desktop, Firefox for Android | Not yet verified on real devices |
@@ -72,4 +72,4 @@ Details and commands: [docs/TESTING.md](docs/TESTING.md). Reports from real devi
 [CONTRIBUTING.md](CONTRIBUTING.md) · [SECURITY.md](SECURITY.md) · [CHANGELOG.md](CHANGELOG.md) · [Discord](https://discord.gg/Q4b7mEyHD8)
 
 ## License
-Free to use, copy, modify and republish publicly **if you credit the source** (author latervipro and a link to this project). See [LICENSE](LICENSE). Provided "AS IS", without warranty.
+Free to use, copy, modify and republish publicly **if you credit the source** (the author's name and a link to this project). See [LICENSE](LICENSE). Provided "AS IS", without warranty.

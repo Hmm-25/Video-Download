@@ -3,7 +3,7 @@
 _Last updated / Cập nhật: 2026-12-12_
 
 ## English
-Video Download is an extension by latervipro. It processes data on your device and has no server, account, advertising or central analytics. **We do not collect, sell or share personal data.**
+This extension processes data on your device and has no server, account, advertising or central analytics. **We do not collect, sell or share personal data.**
 
 - **What it accesses.** To find and download videos it can read video/playlist responses and some JSON data on the pages you open, and it sends requests to the video source to detect and fetch the content. These requests go directly from your browser to the source, not to us.
 - **What is stored on your device.** Settings, your language choice, your acceptance of the terms, a download history (file name, format, size, domain, status; never full source URLs) and temporary task data used to resume downloads and handle errors. Temporary files live in the extension's private storage and are cleaned up as tasks finish. Removing the extension deletes all of it.
@@ -13,7 +13,7 @@ Video Download is an extension by latervipro. It processes data on your device a
 - **Contact.** [Discord](https://discord.gg/Q4b7mEyHD8).
 
 ## Tiếng Việt
-Video Download là tiện ích của latervipro. Tiện ích xử lý dữ liệu ngay trên thiết bị, không có máy chủ, tài khoản, quảng cáo hay hệ thống thống kê tập trung. **Chúng tôi không thu thập, bán hay chia sẻ dữ liệu cá nhân.**
+Tiện ích xử lý dữ liệu ngay trên thiết bị, không có máy chủ, tài khoản, quảng cáo hay hệ thống thống kê tập trung. **Chúng tôi không thu thập, bán hay chia sẻ dữ liệu cá nhân.**
 
 - **Truy cập gì.** Để phát hiện và tải video, tiện ích có thể đọc phản hồi video/playlist và một phần dữ liệu JSON trên trang bạn mở, và gửi yêu cầu tới nguồn video. Các yêu cầu này đi thẳng từ trình duyệt của bạn tới nguồn, không qua chúng tôi.
 - **Lưu gì trên thiết bị.** Cài đặt, ngôn ngữ, việc đồng ý điều khoản, lịch sử tải (tên tệp, định dạng, dung lượng, tên miền, trạng thái; không lưu URL nguồn đầy đủ) và dữ liệu tạm của tác vụ để tiếp tục tải và xử lý lỗi. Tệp tạm nằm trong vùng lưu trữ riêng của tiện ích và được dọn khi xong. Gỡ tiện ích sẽ xóa toàn bộ.

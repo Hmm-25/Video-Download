@@ -1,4 +1,4 @@
-# Kiểm thử 1.0.0
+# Kiểm thử 1.0.1
 
 Quy ước: **Tự động** = chạy lại được bằng lệnh bên dưới, trong Chromium headless trên Linux (tiện ích nạp thật, máy chủ thử dựng tại chỗ). **Mô phỏng** = giả lập điều kiện (ví dụ trang Telegram giả `mock.html`, dừng service worker bằng CDP). **Thiết bị thật** = chưa có kết quả.
 
@@ -6,7 +6,7 @@ Bộ kiểm thử nằm trong thư mục `test/` của repo (không đưa vào t
 
 ## Chạy lại
 ```
-node test/unit.mjs                      # 85 kiểm tra đơn vị, không cần trình duyệt (Node >= 18)
+node test/unit.mjs                      # 86 kiểm tra đơn vị, không cần trình duyệt (Node >= 18)
 # các bộ dưới đây cần playwright-core và Chromium (PW=/đường/dẫn/playwright-core nếu cần)
 LC_ALL=C.UTF-8 node test/e2e/fail.cjs      # 19 kiểm tra kịch bản lỗi khi tải tệp trực tiếp
 LC_ALL=C.UTF-8 node test/e2e/telegram.cjs  # Telegram giả lập (LANGV=en: tiếng Anh; NOCONSENT=1: chưa đồng ý điều khoản)
@@ -18,7 +18,7 @@ Mã thoát khác 0 nếu có kiểm tra không đạt. `telegram.cjs` và `conse
 ## Phạm vi đã kiểm tra (kết quả lần chạy cuối)
 | Bộ | Loại | Nội dung | Kết quả |
 |---|---|---|---|
-| unit.mjs | Tự động | `isSafeUrl` (IPv4/IPv6/số lạ/nội bộ/giao thức), `safeName`, `friendlyError`, Referer, backoff, Retry-After, phân loại lỗi, ngân sách thử lại, hủy khi chờ, bộ lập lịch (hàng đợi, ưu tiên, hủy, chia kết nối), HLS (media/master/AES/DRM/MAP/BYTERANGE/BOM), XML MPD, trích URL | 85/85 |
+| unit.mjs | Tự động | `isSafeUrl` (IPv4/IPv6/số lạ/nội bộ/giao thức), `safeName`, `friendlyError`, Referer, backoff, Retry-After, phân loại lỗi, ngân sách thử lại, hủy khi chờ, bộ lập lịch (hàng đợi, ưu tiên, hủy, chia kết nối), HLS (media/master/AES/DRM/MAP/BYTERANGE/BOM), XML MPD, trích URL | 86/86 |
 | e2e/fail.cjs | Tự động | tải bình thường, 429/503 thoáng qua, ngắt kết nối giữa chừng, không có Range, Content-Range sai (phải báo lỗi, không ghép bừa), 404, 403, bấm "Tải" hai lần, hủy, tạm dừng/tiếp tục, dừng service worker rồi tiếp tục, chặn khi chưa đồng ý điều khoản | 19/19 |
 | e2e/telegram.cjs | Mô phỏng | tải 1 tệp, tải tất cả (4 xong, 1 trùng bị bỏ qua, 1 lệch thời lượng bị chặn), nút Sao chép lỗi, tiếng Việt và tiếng Anh, chưa đồng ý điều khoản | đạt |
 | e2e/consent.cjs | Tự động | hộp thoại lần đầu, chặn tải trước khi đồng ý, đổi VI/EN, liên kết Discord, trang điều khoản/quyền riêng tư | 16/16 |
@@ -42,7 +42,7 @@ Mã thoát khác 0 nếu có kiểm tra không đạt. `telegram.cjs` và `conse
 - URL tải: `isSafeUrl` + quy tắc DNR chặn chuyển hướng vào mạng nội bộ.
 
 ## Checklist thử thủ công trên thiết bị
-1. Cài bản mới; mở một trang có video MP4 → bấm "Tải" → hộp thoại điều khoản hiện → chọn ngôn ngữ, tích đồng ý → tệp tải xong và có trong Tải xuống.
+1. Cài bản mới; mở một trang có video MP4 → bấm biểu tượng tải ở góc video → hộp thoại điều khoản hiện → chọn ngôn ngữ, tích đồng ý → tệp tải xong và có trong Tải xuống.
 2. Trang HLS → bảng hiện %, tốc độ; tệp `.mp4` phát được (MX Player/VLC).
 3. Tạm dừng → Tiếp tục; tắt/bật Wi-Fi giữa chừng → thử Tiếp tục.
 4. Telegram Web: tải 1 video, tải tất cả; kiểm tra tệp mở được.

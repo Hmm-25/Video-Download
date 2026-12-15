@@ -1,8 +1,9 @@
 {
   "manifest_version": 3,
   "name": "Video Download",
-  "version": "1.0.0",
-  "description": "Công cụ phát hiện và tải video từ các nguồn web được hỗ trợ. By latervipro.",
+  "version": "1.0.1",
+  "description": "Công cụ phát hiện và tải video từ các nguồn web được hỗ trợ.",
+  "homepage_url": "https://github.com/Hmm-25/Video-Download",
   "author": "latervipro",
   "icons": {
     "16": "assets/icon16.png",

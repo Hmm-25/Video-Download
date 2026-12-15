@@ -31,7 +31,7 @@
   const HTML = `<style>${CSS}</style><div class="scrim"><div class="dlg" role="dialog" aria-modal="true" aria-labelledby="t">
     <h2 id="t">Chào mừng đến Video Download</h2><p class="sub">Chọn ngôn ngữ và xác nhận để bắt đầu tải.</p>
     <p class="lab">Ngôn ngữ</p><div class="langs"><button type="button" data-l="vi">🇻🇳 VI</button><button type="button" data-l="en">🇬🇧 EN</button></div>
-    <div class="sum"><b>Tóm tắt:</b> Miễn phí; được sao chép, sửa và đăng lại công khai nếu ghi rõ nguồn (tác giả latervipro và liên kết dự án gốc); chỉ tải nội dung bạn có quyền tải; không vượt DRM; xử lý trên máy bạn, không tài khoản, không quảng cáo.</div>
+    <div class="sum"><b>Tóm tắt:</b> Miễn phí; được sao chép, sửa và đăng lại công khai nếu ghi rõ nguồn (tên tác giả và liên kết dự án gốc); chỉ tải nội dung bạn có quyền tải; không vượt DRM; xử lý trên máy bạn, không tài khoản, không quảng cáo.</div>
     <label class="chk"><input type="checkbox" id="ag"><span class="box"></span><span>Tôi đã đọc và đồng ý với <a href="#" id="tl">điều khoản sử dụng</a> <span class="req">*</span></span></label>
     <p class="dc"><a href="${DISCORD}" target="_blank" rel="noopener noreferrer">Tham gia cộng đồng Discord</a></p>
     <p class="hint" id="hint"></p><button type="button" class="go" id="go" disabled>Xong, bắt đầu tải</button>
